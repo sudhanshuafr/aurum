@@ -193,7 +193,7 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 <details>
 <summary>For the careful: file check (SHA-256)</summary>
 
-`9fedc93e4612d8a88275d6ade00b79f7db8842f4e1debf95a35cc9e4e17b1187`
+`46117bf4ba528504f4614432ba739411cd2fa9b30a33fbd6582f2aa57d356035`
 
 </details>
 
