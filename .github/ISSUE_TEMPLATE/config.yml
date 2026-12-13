@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: In-app feedback
+    url: https://github.com/sudhanshuafr/aurum#feedback
+    about: You can also send feedback from the app (You → Appearance → Feedback & bugs).

@@ -1,0 +1,24 @@
+name: Bug report
+description: Something in Aurum isn't working right
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: Screenshots help a lot (blur anything personal). }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: What did you expect? }
+  - type: input
+    id: version
+    attributes: { label: Aurum version, placeholder: "0.8.0 (You → Appearance)" }
+    validations: { required: true }
+  - type: input
+    id: phone
+    attributes: { label: Phone and Android version, placeholder: "Pixel 8, Android 15" }
+  - type: dropdown
+    id: device
+    attributes:
+      label: What do you wear?
+      multiple: true
+      options: [Amazfit Helio Strap, Galaxy Watch, Fitbit / Pixel Watch, Oura, Other Health Connect device, Bluetooth heart-rate strap, Just my phone]
