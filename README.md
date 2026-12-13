@@ -4,7 +4,7 @@
 <p align="center"><b>Your fitness band collects a lot of numbers. Aurum tells you what they mean.</b></p>
 
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-0.8.1%20beta-F5B942">
+<img alt="Version" src="https://img.shields.io/badge/version-0.8.2%20beta-F5B942">
 <img alt="Android" src="https://img.shields.io/badge/Android-9%2B-3DDC84?logo=android&logoColor=white">
 <img alt="Free" src="https://img.shields.io/badge/price-free-2FBF71">
 <img alt="No subscription" src="https://img.shields.io/badge/subscription-none-2FBF71">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.1.apk"><b>⬇ Download for Android (free, 6 MB)</b></a> ·
+<a href="https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.2.apk"><b>⬇ Download for Android (free, 6 MB)</b></a> ·
 <a href="#what-you-get">What you get</a> ·
 <a href="#questions">Questions</a>
 </p>
@@ -34,6 +34,7 @@ Aurum reads the data your band already collects and turns it into simple, everyd
 - 😴 **How well did I sleep?** And how much sleep *you* actually need.
 - 🏃 **How hard did I work?** Your workouts are spotted automatically.
 - 🔋 **How much energy do I have left?** A battery for your body that fills up when you sleep and drains through the day.
+- 🍽️ **What am I eating?** Log meals in seconds from 270+ foods, or bring them in from Zepp and other food apps, and see how many calories you have left.
 - 🎂 **How old is my body, really?** An estimate of your body's age based on your fitness and habits.
 
 It's **free**, needs **no account**, shows **no ads**, and **keeps all your data on your phone**.
@@ -51,6 +52,7 @@ It's **free**, needs **no account**, shows **no ads**, and **keeps all your data
 | **Fitbit, Pixel Watch, Oura ring** and other devices that sync with Google's Health Connect | ✅ Includes your past data too. |
 | **Chest or arm heart-rate strap** (Polar, Wahoo, Coospo…) | ✅ Connects directly for workouts. |
 | **No wearable, just a phone** | ✅ Steps and any sleep your phone tracks. |
+| **Food apps** (Zepp, Samsung Health, MyFitnessPal…) | ✅ Meals you log there show up in Aurum through Health Connect. |
 
 You need an **Android phone** (Android 9 or newer). iPhone isn't supported yet.
 
@@ -99,11 +101,22 @@ The important part: Aurum compares you **with yourself**, not with other people.
 ### 🏃 Workouts and steps, tracked for you
 
 - Aurum **notices your workouts automatically**: walking, running, cycling, weights or interval training. No buttons to press.
-- You can still log anything yourself, including gym sets.
+- Log anything yourself in a few taps. The **gym log** remembers what you lifted last time, fills in your next set and runs a rest timer between sets.
 - A **daily step goal** that adjusts to you, or set your own.
 - Calories split into **"active"** (from moving) and **"resting"** (what your body uses anyway), so you don't wake up to "300 calories burned" and wonder why.
 
 <p align="center"><img src="docs/img/strain.jpg" width="260" alt="Workouts screen"></p>
+
+### 🍽️ Food and calorie tracking
+
+- **Search 270+ everyday foods** from around the world: Indian, Italian, Mexican, Chinese, Japanese, Thai, Middle Eastern and more. Works offline.
+- Log by **breakfast, lunch, snacks and dinner**, in servings or grams.
+- **Recent foods and My foods**: save foods, home recipes or a whole usual breakfast, then log them again with one tap.
+- Calories are **worked out from protein, carbs and fat**, or you can type them in. Add fibre, sugar, sodium, vitamins and minerals if you like.
+- Pick a **goal** (lose, keep or gain weight) and see **calories left** for today, based on what *your* body actually burns.
+- Already log food in Zepp or another app? Those meals come in automatically.
+
+<p align="center"><img src="docs/img/food.jpg" width="260" alt="Food tracking screen"> &nbsp; <img src="docs/img/gym.jpg" width="260" alt="Gym log"></p>
 
 ### 🔋 A battery for your body
 
@@ -160,6 +173,7 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 | Device | **The one you own** | You buy theirs |
 | Recovery, sleep, strain | ✅ | ✅ |
 | Body age | ✅ | Sometimes extra |
+| Food and calorie tracking | ✅ | Usually a separate app |
 | Account needed | **No** | Yes |
 | Your data | **On your phone** | Their servers |
 
@@ -167,7 +181,7 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 
 ## How to install
 
-1. On your Android phone, tap **[Download Aurum](https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.1.apk)**.
+1. On your Android phone, tap **[Download Aurum](https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.2.apk)**.
 2. Open the downloaded file. If your phone asks, allow it to install apps from your browser (this app isn't on the Play Store yet).
 3. Follow the short welcome steps: pick a style, add a few details about you, and choose what you wear.
 4. Wear your band as usual. Your scores become more personal over the first week or two.

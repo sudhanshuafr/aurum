@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.8.2 (beta), December 2026
+
+- Food tracking: search 270+ foods from around the world, pick servings or grams, and log by breakfast, lunch, snacks and dinner
+- Calories worked out from protein, carbs and fat, or typed in; fibre, sugar, sodium, vitamins and minerals too
+- My foods: save foods and whole meals you eat often and log them again with one tap
+- Calorie goal: lose, keep or gain weight, with calories left for today
+- Meals from Zepp, Samsung Health and other food apps come in through Health Connect
+- Periods, VO2max, skin temperature and bone mass from Health Connect
+- Gym log: recent exercises, what you did last time, sets filled in for you and a rest timer
+- Quicker activity logging, and log your weight by hand
+- "Check for updates" works again
+
 ## 0.8.1 (beta), December 2026
 
 - Fixed the Zepp sign-in screen: the email and password boxes are no longer cut off, and stay in view while you type
