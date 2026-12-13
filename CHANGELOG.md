@@ -2,7 +2,7 @@
 
 ## 0.8.1 (beta), December 2026
 
-- Fixed the Zepp sign-in screen: the email and password boxes are no longer cut off at the top
+- Fixed the Zepp sign-in screen: the email and password boxes are no longer cut off, and stay in view while you type
 - Hid "Login with Challenge", which needs a code most people can't get; Google sign-in still works
 
 ## 0.8.0 (beta), December 2026
