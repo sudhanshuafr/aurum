@@ -4,7 +4,7 @@
 <p align="center"><b>Your fitness band collects a lot of numbers. Aurum tells you what they mean.</b></p>
 
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-0.8.2%20beta-F5B942">
+<img alt="Version" src="https://img.shields.io/badge/version-0.8.3%20beta-F5B942">
 <img alt="Android" src="https://img.shields.io/badge/Android-9%2B-3DDC84?logo=android&logoColor=white">
 <img alt="Free" src="https://img.shields.io/badge/price-free-2FBF71">
 <img alt="No subscription" src="https://img.shields.io/badge/subscription-none-2FBF71">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.2.apk"><b>⬇ Download for Android (free, 6 MB)</b></a> ·
+<a href="https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.3.apk"><b>⬇ Download for Android (free, 6 MB)</b></a> ·
 <a href="#what-you-get">What you get</a> ·
 <a href="#questions">Questions</a>
 </p>
@@ -109,12 +109,14 @@ The important part: Aurum compares you **with yourself**, not with other people.
 
 ### 🍽️ Food and calorie tracking
 
+- **Just say or type what you ate**: "2 rotis, a katori of dal and a banana". Aurum finds the foods and amounts on your phone, offline, and you check them before they're logged. Works by voice too 🎤.
 - **Search 270+ everyday foods** from around the world: Indian, Italian, Mexican, Chinese, Japanese, Thai, Middle Eastern and more. Works offline.
 - Log by **breakfast, lunch, snacks and dinner**, in servings or grams.
 - **Recent foods and My foods**: save foods, home recipes or a whole usual breakfast, then log them again with one tap.
 - Calories are **worked out from protein, carbs and fat**, or you can type them in. Add fibre, sugar, sodium, vitamins and minerals if you like.
 - Pick a **goal** (lose, keep or gain weight) and see **calories left** for today, based on what *your* body actually burns.
 - Already log food in Zepp or another app? Those meals come in automatically.
+- **Optional: use your own AI.** Connect Claude, OpenAI, Gemini, or an AI running on your own computer (Ollama, LM Studio) to estimate a meal from a **photo** or a description. Your meal goes only to the AI you chose, only when you tap the button; your key stays encrypted on your phone.
 
 <p align="center"><img src="docs/img/food.jpg" width="260" alt="Food tracking screen"> &nbsp; <img src="docs/img/gym.jpg" width="260" alt="Gym log"></p>
 
@@ -181,7 +183,7 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 
 ## How to install
 
-1. On your Android phone, tap **[Download Aurum](https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.2.apk)**.
+1. On your Android phone, tap **[Download Aurum](https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.3.apk)**.
 2. Open the downloaded file. If your phone asks, allow it to install apps from your browser (this app isn't on the Play Store yet).
 3. Follow the short welcome steps: pick a style, add a few details about you, and choose what you wear.
 4. Wear your band as usual. Your scores become more personal over the first week or two.
@@ -191,7 +193,7 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 <details>
 <summary>For the careful: file check (SHA-256)</summary>
 
-`44c263d2dd0e948df9888c2b26e88310f75aee9d9a1f4fea2623efda5b5a2423`
+`e6b2aa9e75ca86515e7bd43a13be7ae09fd5ff14f41fab21753ff3be93030ea6`
 
 </details>
 

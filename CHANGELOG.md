@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.3 (beta), December 2026
+
+- Describe your meal: type or say "2 rotis, dal and a banana" and Aurum finds the foods and amounts, offline
+- Log food by voice
+- Optional "use your own AI" (Claude, OpenAI, Gemini, or one on your own computer) to estimate a meal from a photo or a description
+- Headline chip on the Strain, Fuel and Cycle pages
+
 ## 0.8.2 (beta), December 2026
 
 - Food tracking: search 270+ foods from around the world, pick servings or grams, and log by breakfast, lunch, snacks and dinner
