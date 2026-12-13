@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/img/icon.jpg" width="420" alt="Aurum app icon"></p>
+<p align="center"><img src="docs/img/app-icon.png" width="112" alt="Aurum app icon"></p>
 
 <h1 align="center">Aurum</h1>
 <p align="center"><b>Your fitness band collects a lot of numbers. Aurum tells you what they mean.</b></p>
@@ -18,7 +18,7 @@
 <a href="#questions">Questions</a>
 </p>
 
-<p align="center"><img src="docs/img/preview.gif" width="300" alt="Aurum in 15 seconds"></p>
+<p align="center"><img src="docs/img/preview.gif" width="260" alt="Aurum in 15 seconds"></p>
 
 ---
 
@@ -62,8 +62,6 @@ You need an **Android phone** (Android 9 or newer). iPhone isn't supported yet.
 
 ### 🌅 A morning answer, not a wall of numbers
 
-<img src="docs/img/home.jpg" width="280" align="right" alt="Home screen">
-
 Open the app and the first screen tells you:
 
 - **Recovery:** how ready your body is today (higher is better)
@@ -74,11 +72,9 @@ A friendly coach sums it up in one sentence, like *"Steady and ready. A focused 
 
 The picture at the top even changes with the time of day and with how you're doing: sunny when you're well rested, rainy when you need a break.
 
-<br clear="right">
+<p align="center"><img src="docs/img/home.jpg" width="260" alt="Home screen"></p>
 
 ### 💚 Recovery: should you push or rest?
-
-<img src="docs/img/recovery.jpg" width="280" align="right" alt="Recovery screen">
 
 Every morning, Aurum checks your heart and your sleep and gives you a score from 1 to 99%.
 
@@ -88,11 +84,9 @@ Every morning, Aurum checks your heart and your sleep and gives you a score from
 
 The important part: Aurum compares you **with yourself**, not with other people. Everyone's "normal" is different, so the score only moves when something has really changed for *you*. It also tells you *why*: a late night, a hard workout or a drink the evening before.
 
-<br clear="right">
+<p align="center"><img src="docs/img/recovery.jpg" width="260" alt="Recovery screen"></p>
 
 ### 😴 Sleep you can understand
-
-<img src="docs/img/sleep.jpg" width="280" align="right" alt="Sleep screen">
 
 - A **sleep score** for last night
 - **How much sleep you need**, learned from your own good nights rather than a one-size-fits-all 8 hours
@@ -100,18 +94,16 @@ The important part: Aurum compares you **with yourself**, not with other people.
 - **Naps count too**, and they recharge your energy
 - A suggested **bedtime for tonight**
 
-<br clear="right">
+<p align="center"><img src="docs/img/sleep.jpg" width="260" alt="Sleep screen"></p>
 
 ### 🏃 Workouts and steps, tracked for you
-
-<img src="docs/img/strain.jpg" width="280" align="right" alt="Workouts screen">
 
 - Aurum **notices your workouts automatically**: walking, running, cycling, weights or interval training. No buttons to press.
 - You can still log anything yourself, including gym sets.
 - A **daily step goal** that adjusts to you, or set your own.
 - Calories split into **"active"** (from moving) and **"resting"** (what your body uses anyway), so you don't wake up to "300 calories burned" and wonder why.
 
-<br clear="right">
+<p align="center"><img src="docs/img/strain.jpg" width="260" alt="Workouts screen"></p>
 
 ### 🔋 A battery for your body
 
@@ -119,50 +111,42 @@ Like your phone, your body charges and drains. Aurum shows a **body battery from
 
 ### ❤️ Your health signs at a glance
 
-<img src="docs/img/vitals.jpg" width="280" align="right" alt="Health signs screen">
-
 See your resting heart rate, breathing, blood oxygen and more, each with **your normal range** shaded in. Tap any of them to see the last day, week or month.
 
 If several signs change together for a few nights, which can happen when you're getting run-down, Aurum gives you a gentle heads-up.
 
-<br clear="right">
+<p align="center"><img src="docs/img/vitals.jpg" width="260" alt="Health signs screen"></p>
 
 ### 🎂 How old is your body?
-
-<img src="docs/img/bio-age.jpg" width="280" align="right" alt="Body age screen">
 
 Aurum estimates your **body's age** from things like your fitness, heart, sleep, activity and a few lifestyle questions. Then it shows **which habits are making you younger or older**, and whether you're ageing faster or slower than the calendar.
 
 It changes slowly, week by week, so one good or bad day doesn't throw it off.
 
-<br clear="right">
+<p align="center"><img src="docs/img/bio-age.jpg" width="260" alt="Body age screen"></p>
 
 ### 📓 Find out what really works for you
-
-<img src="docs/img/journal.jpg" width="280" align="right" alt="Journal screen">
 
 - **Quick daily check-in:** how you feel and anything going on (travel, deadlines, feeling unwell).
 - **Habits:** mark things like coffee, alcohol or meditation, and Aurum shows which ones actually affect *your* next morning.
 - **Experiments:** trying something new, like magnesium before bed? Aurum compares your days before and after and tells you if it really made a difference.
 
-<br clear="right">
+<p align="center"><img src="docs/img/journal.jpg" width="260" alt="Journal screen"></p>
 
 ### 🐱 A little companion
 
-<p align="center"><img src="docs/img/companions.jpg" width="440" alt="Companions"></p>
+<p align="center"><img src="docs/img/companions.jpg" width="340" alt="Companions"></p>
 
 Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when you're full of energy, sleepy when you need rest. Give it a name and a colour.
 
 ### ✨ Make it yours
-
-<img src="docs/img/welcome.jpg" width="280" align="right" alt="Welcome screen">
 
 - Choose **Simple** (just the essentials) or **Detailed** (every chart) when you first open the app. You can switch any time.
 - Move or hide any card.
 - Light and dark mode.
 - **Home-screen widgets** so you can check your day without opening the app.
 
-<br clear="right">
+<p align="center"><img src="docs/img/welcome.jpg" width="260" alt="Welcome screen"></p>
 
 <p align="center"><img src="docs/img/widgets.jpg" width="720" alt="Home-screen widgets"></p>
 
@@ -170,14 +154,14 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 
 ## Aurum vs paid trackers
 
-| | **Aurum** | Typical paid recovery trackers |
+| | **Aurum** | Paid trackers |
 |---|---|---|
 | Cost | **Free** | Monthly subscription |
-| Device | **The band or watch you already have** | You must buy theirs |
-| Recovery, sleep and strain scores | ✅ | ✅ |
-| Body age | ✅ | Sometimes, often extra |
+| Device | **The one you own** | You buy theirs |
+| Recovery, sleep, strain | ✅ | ✅ |
+| Body age | ✅ | Sometimes extra |
 | Account needed | **No** | Yes |
-| Where your data goes | **Stays on your phone** | Their servers |
+| Your data | **On your phone** | Their servers |
 
 ---
 
@@ -213,8 +197,8 @@ Aurum needs about a week or two to learn what's normal for you. After that, the 
 **I have an Amazfit Helio Strap. Do I still need the Zepp app?**
 Only once, to sign in and connect. Close the Zepp app before connecting so it doesn't hold on to the strap.
 
-**Zepp asks me for a "Login with Challenge" code.**
-That page comes from Zepp, not Aurum. Try signing in with your Zepp email and password instead. If that doesn't work, you can connect the strap manually in *You → Devices*.
+**I sign in to Zepp with Google. Does that work?**
+Usually, yes. If Google says "this browser or app may not be secure", sign in with your Zepp email and password instead, or connect the strap manually in *You → Devices*.
 
 **Is it a medical app?**
 No. Aurum is a wellness app to help you understand your body. It doesn't diagnose anything. See a doctor about any health concern.
