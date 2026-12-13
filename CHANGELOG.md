@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.1 (beta), December 2026
+
+- Fixed the Zepp sign-in screen: the sign-in form is no longer covered or cut off
+
 ## 0.8.0 (beta), December 2026
 
 First public beta.
