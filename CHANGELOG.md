@@ -2,6 +2,7 @@
 
 ## 0.8.3 (beta), December 2026
 
+- 15,000+ foods from around the world: the USDA and French CIQUAL food tables plus hand-checked European and American classics
 - Describe your meal: type or say "2 rotis, dal and a banana" and Aurum finds the foods and amounts, offline
 - Log food by voice
 - Optional "use your own AI" (Claude, OpenAI, Gemini, or one on your own computer) to estimate a meal from a photo or a description

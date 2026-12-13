@@ -34,7 +34,7 @@ Aurum reads the data your band already collects and turns it into simple, everyd
 - 😴 **How well did I sleep?** And how much sleep *you* actually need.
 - 🏃 **How hard did I work?** Your workouts are spotted automatically.
 - 🔋 **How much energy do I have left?** A battery for your body that fills up when you sleep and drains through the day.
-- 🍽️ **What am I eating?** Log meals in seconds from 270+ foods, or bring them in from Zepp and other food apps, and see how many calories you have left.
+- 🍽️ **What am I eating?** Log meals in seconds from 15,000+ foods, or bring them in from Zepp and other food apps, and see how many calories you have left.
 - 🎂 **How old is my body, really?** An estimate of your body's age based on your fitness and habits.
 
 It's **free**, needs **no account**, shows **no ads**, and **keeps all your data on your phone**.
@@ -110,7 +110,7 @@ The important part: Aurum compares you **with yourself**, not with other people.
 ### 🍽️ Food and calorie tracking
 
 - **Just say or type what you ate**: "2 rotis, a katori of dal and a banana". Aurum finds the foods and amounts on your phone, offline, and you check them before they're logged. Works by voice too 🎤.
-- **Search 270+ everyday foods** from around the world: Indian, Italian, Mexican, Chinese, Japanese, Thai, Middle Eastern and more. Works offline.
+- **Search 15,000+ foods** from around the world: hand-checked Indian, European, American, Italian, Mexican, Chinese, Japanese, Thai and Middle Eastern dishes, plus the full USDA and French CIQUAL food tables. Works offline.
 - Log by **breakfast, lunch, snacks and dinner**, in servings or grams.
 - **Recent foods and My foods**: save foods, home recipes or a whole usual breakfast, then log them again with one tap.
 - Calories are **worked out from protein, carbs and fat**, or you can type them in. Add fibre, sugar, sodium, vitamins and minerals if you like.
@@ -193,7 +193,7 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 <details>
 <summary>For the careful: file check (SHA-256)</summary>
 
-`e6b2aa9e75ca86515e7bd43a13be7ae09fd5ff14f41fab21753ff3be93030ea6`
+`a7171f830bacc1dc268b8416e8a84788487652473c6660e325e525e6262b71ed`
 
 </details>
 
@@ -235,4 +235,4 @@ See what's changed in the [changelog](CHANGELOG.md).
 
 ---
 
-<sub>**Disclaimer:** Aurum is a wellness app, not a medical device, and does not diagnose, treat or prevent any condition. Aurum is an independent project and is not affiliated with or endorsed by Amazfit, Zepp Health, Samsung, Google, Fitbit, Oura, Polar, Wahoo or any other brand mentioned; names are used only to say which devices it works with. This is beta software: use at your own risk. Launch video music: Sascha Ende, ende.app (CC BY 4.0).</sub>
+<sub>**Disclaimer:** Aurum is a wellness app, not a medical device, and does not diagnose, treat or prevent any condition. Aurum is an independent project and is not affiliated with or endorsed by Amazfit, Zepp Health, Samsung, Google, Fitbit, Oura, Polar, Wahoo or any other brand mentioned; names are used only to say which devices it works with. This is beta software: use at your own risk. Food data: USDA FoodData Central (public domain) and ANSES-CIQUAL 2017 French food composition table (Licence Ouverte / Etalab). Launch video music: Sascha Ende, ende.app (CC BY 4.0).</sub>
