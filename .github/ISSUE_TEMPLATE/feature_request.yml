@@ -1,0 +1,14 @@
+name: Feature request
+description: An idea to make Aurum better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: What would you like?, description: What problem would it solve for you? }
+    validations: { required: true }
+  - type: dropdown
+    id: device
+    attributes:
+      label: What do you wear?
+      multiple: true
+      options: [Amazfit Helio Strap, Galaxy Watch, Fitbit / Pixel Watch, Oura, Other Health Connect device, Bluetooth heart-rate strap, Just my phone]

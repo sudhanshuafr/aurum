@@ -1,17 +1,28 @@
 <p align="center"><img src="docs/img/icon.jpg" width="420" alt="Aurum app icon"></p>
 
 <h1 align="center">Aurum</h1>
-<p align="center"><b>Your body, explained.</b><br>
-A free Android app that turns the raw numbers from your fitness band or watch into a few clear answers:<br>
-how recovered you are, how you slept, how hard to go today, and how your energy will last.</p>
+<p align="center"><b>Recovery, sleep and strain coaching for the fitness band you already own. Free, private, no subscription.</b></p>
 
 <p align="center">
-<a href="https://github.com/sudhanshuafr/aurum/raw/release/v0.8.0/downloads/Aurum-0.8.0.apk"><b>⬇ Download Aurum 0.8.0 (APK, 6 MB)</b></a> ·
-<a href="RELEASE_NOTES.md">Release notes</a> ·
-<a href="docs/aurum-launch.mp4">Watch the 24-second video</a>
+<img alt="Version" src="https://img.shields.io/badge/version-0.8.0%20beta-F5B942">
+<img alt="Platform" src="https://img.shields.io/badge/platform-Android%209%2B-3DDC84?logo=android&logoColor=white">
+<img alt="Price" src="https://img.shields.io/badge/price-free-2FBF71">
+<img alt="Subscription" src="https://img.shields.io/badge/subscription-none-2FBF71">
+<img alt="Privacy" src="https://img.shields.io/badge/data-stays%20on%20your%20phone-6C63FF">
+<img alt="Stars" src="https://img.shields.io/github/stars/sudhanshuafr/aurum?style=social">
 </p>
 
-> **Free beta · Android 9+ · no account · no ads · your data stays on your phone**
+<p align="center">
+<a href="https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.0.apk"><b>⬇ Download the APK (6 MB)</b></a> ·
+<a href="#features">Features</a> ·
+<a href="#faq">FAQ</a> ·
+<a href="CHANGELOG.md">Changelog</a> ·
+<a href="docs/aurum-launch.mp4">Launch video</a>
+</p>
+
+<p align="center"><img src="docs/img/preview.gif" width="300" alt="Aurum in 15 seconds"></p>
+
+<p align="center"><b>⭐ If Aurum helps you, star the repo.</b> It's a one-person project, and stars help other people find it.</p>
 
 ---
 
@@ -33,6 +44,9 @@ how recovered you are, how you slept, how hard to go today, and how your energy 
   - [Your companion](#your-companion)
   - [Simple or detailed](#simple-or-detailed)
   - [Widgets](#widgets)
+- [Aurum vs subscription trackers](#aurum-vs-subscription-trackers)
+- [FAQ](#faq)
+- [Roadmap](#roadmap)
 - [Privacy](#privacy)
 - [Install](#install)
 - [Feedback](#feedback)
@@ -207,6 +221,47 @@ Home-screen widgets for your rings, sleep, your week and trained muscles, in lig
 
 ---
 
+## Aurum vs subscription trackers
+
+| | Aurum | Typical recovery-tracking subscription |
+|---|---|---|
+| Price | **Free** | Monthly subscription |
+| Hardware | **The band or watch you already own** | Their own band |
+| Recovery, sleep, strain, body battery | ✅ | ✅ |
+| Scores against **your own** normal | ✅ | Varies |
+| Biological age and pace of ageing | ✅ | Often extra |
+| Habit and experiment insights | ✅ | Varies |
+| Account required | **No** | Yes |
+| Where your data lives | **Only on your phone** | Their cloud |
+
+## FAQ
+
+**Is it really free?** Yes. No subscription, no ads, no account.
+
+**Which phones work?** Android 9 or newer. iPhone isn't supported yet.
+
+**Do I need the Zepp app?** Only once, if you use the Helio Strap's Zepp sign-in to pair. After that Aurum talks to the strap directly. Force-stop Zepp before pairing so it doesn't hold the strap.
+
+**My account uses Google/Apple sign-in and Zepp asks for a "challenge".** That page is Zepp's own website. Use your Zepp email and password if your account has one, or pair manually with the strap's key under *You → Devices*.
+
+**Is my health data uploaded anywhere?** No. Everything is computed and stored on your phone. You can export it as a spreadsheet.
+
+**How accurate is it?** Aurum uses published methods for HRV, heart rate, sleep and training load, compares you with your own baseline, and is tested against many simulated people. It's a wellness tool, not a medical device.
+
+**Why is my first week "calibrating"?** Aurum learns your normal over the first 1–2 weeks. Scores get more personal as data builds up.
+
+**How do I update?** The app checks this repo for new versions once a day. Install the new APK over the old one; your data stays.
+
+## Roadmap
+
+- [ ] Official GitHub Releases with automatic update downloads
+- [ ] More languages
+- [ ] More bands that work directly over Bluetooth
+- [ ] iPhone version (exploring)
+- [ ] Google Play release
+
+Have an idea? [Open a feature request](../../issues/new/choose). Upvote others with 👍.
+
 ## Privacy
 
 - **Everything stays on your phone.** No account, no cloud, no ads, no tracking.
@@ -215,7 +270,7 @@ Home-screen widgets for your rings, sleep, your week and trained muscles, in lig
 
 ## Install
 
-1. Download **[Aurum-0.8.0.apk](https://github.com/sudhanshuafr/aurum/raw/release/v0.8.0/downloads/Aurum-0.8.0.apk)** on your Android phone (Android 9 or newer).
+1. Download **[Aurum-0.8.0.apk](https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.0.apk)** on your Android phone (Android 9 or newer).
 2. Open it. If asked, allow your browser or file manager to install apps.
 3. Follow the welcome screens: pick your style, enter a few details, choose what you wear.
 4. Updates install over the old version and keep your data.
@@ -224,7 +279,9 @@ SHA-256: `ba29fae44ef65ce54eb33b6ad67faf2eb04618be765f4e69784761fdd9657ced`
 
 ## Feedback
 
-Found a bug or have an idea? Use **You → Appearance → Feedback & bugs** in the app (it opens an email with your phone model and app version filled in), or open an issue here.
+**⭐ Star the repo** to follow new versions, and share it with a friend who has a fitness band.
+
+Found a bug or have an idea? Use **You → Appearance → Feedback & bugs** in the app (it opens an email with your phone model and app version filled in), or [open an issue](../../issues/new/choose).
 
 ## Disclaimer
 
