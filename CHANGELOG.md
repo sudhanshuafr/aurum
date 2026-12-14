@@ -11,7 +11,7 @@
 - Naps you were awake for (a film in bed) are left out, and you can remove one with ✕
 - Body battery now follows Recovery: a poor recovery night can't refill it to 100
 - Steadier, fairer Recovery: HRV is read together with its 7-night average (Plews et al.), so one odd night can't swing it. Your own baseline counts from day one, so people with naturally high HRV no longer get inflated scores in their first weeks
-- Sleep consistency is now the Sleep Regularity Index (Phillips et al. 2017)
+- Sleep consistency is now based on the Sleep Regularity Index (Phillips et al. 2017)
 
 ## 0.8.2 (beta), December 2026
 

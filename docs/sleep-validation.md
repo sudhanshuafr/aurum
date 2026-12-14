@@ -33,4 +33,4 @@ The table covers single 30-second stretches. Over 20-minute stretches, the model
   | All three at once | 8 points |
   | A genuinely bad night (HRV −30%, resting HR +5, short sleep) | 40 points |
 
-- **Sleep consistency** is the Sleep Regularity Index (Phillips et al. 2017): the chance you're in the same state, asleep or awake, at the same clock time on consecutive days. In UK Biobank, regularity predicted mortality more strongly than sleep length did (Windred et al. 2024).
+- **Sleep consistency** is based on the Sleep Regularity Index (Phillips et al. 2017): the chance you're in the same state, asleep or awake, at the same clock time on consecutive days. In UK Biobank, regularity predicted mortality more strongly than sleep length did (Windred et al. 2024). Most adults score 70–90 on the raw index, so Aurum stretches it: raw 100 shows as 100, 75 as 50, and 50 or below as 0. Without this, nearly everyone would sit near the top.
