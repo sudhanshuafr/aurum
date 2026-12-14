@@ -1,14 +1,8 @@
 {
-  "version": "0.8.7",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.7.apk",
-  "sha256": "d73b551885436b05d13d0dbace71e7ff0e82d32cde8e647cb3774455d25003bb",
+  "version": "0.8.8",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.8.apk",
+  "sha256": "fbb55708bd7fc50b6e1ad7c126b2b1c6a75daa45ce8920e78a7e6e3529e6ea5b",
   "changes": [
-    "Helio Strap alarms: set them in the app, the band vibrates on your wrist (Devices → band)",
-    "Fixed: walks counted twice as effort and stress, which could drain body battery to 0",
-    "Body battery drains more slowly when low, so hard days don't sit at 0",
-    "Pottering about no longer counts as exercise in strain and active calories",
-    "Better automatic workout detection, checked against lab activity data",
-    "Fixed: detail sheets shaking when pulled up",
-    "Recovery and sleep scores are unchanged by this update"
+    "Live workout dashboard: big live heart rate in zone colours, timer, calories, strain, average and peak, time in zones; the screen stays on, and you save it as a workout when done (Strain → Live workout)"
   ]
 }
