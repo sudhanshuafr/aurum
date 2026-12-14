@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.8 (beta), December 2026
+
+- Live workout dashboard: big live heart rate in zone colours, timer, calories, strain, average and peak, time in zones; the screen stays on, and you save it as a workout when done (Strain → Live workout)
+
 ## 0.8.7 (beta), December 2026
 
 - Helio Strap: set alarms on the band (Devices → band, while connected). It vibrates on your wrist, with optional smart wake
