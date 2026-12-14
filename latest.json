@@ -1,12 +1,14 @@
 {
-  "version": "0.8.6",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.6.apk",
-  "sha256": "5a9dde34491ec4410085111f764874a6388d3bb0821752d75f5025a943923560",
+  "version": "0.8.7",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.7.apk",
+  "sha256": "d73b551885436b05d13d0dbace71e7ff0e82d32cde8e647cb3774455d25003bb",
   "changes": [
-    "Distance and pace for walks and runs the band detects on its own, estimated from your steps (the band has no GPS, so no route)",
-    "Today's distance on the Steps card",
-    "Activities Aurum found on its own carry a small \"Auto\" badge",
-    "Only real walks and runs are listed: steps around the house still count as steps, not as a walk",
-    "A new, simpler app icon"
+    "Helio Strap alarms: set them in the app, the band vibrates on your wrist (Devices → band)",
+    "Fixed: walks counted twice as effort and stress, which could drain body battery to 0",
+    "Body battery drains more slowly when low, so hard days don't sit at 0",
+    "Pottering about no longer counts as exercise in strain and active calories",
+    "Better automatic workout detection, checked against lab activity data",
+    "Fixed: detail sheets shaking when pulled up",
+    "Recovery and sleep scores are unchanged by this update"
   ]
 }

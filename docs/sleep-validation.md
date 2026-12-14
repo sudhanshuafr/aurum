@@ -34,3 +34,12 @@ The table covers single 30-second stretches. Over 20-minute stretches, the model
   | A genuinely bad night (HRV −30%, resting HR +5, short sleep) | 40 points |
 
 - **Sleep consistency** is based on the Sleep Regularity Index (Phillips et al. 2017): the chance you're in the same state, asleep or awake, at the same clock time on consecutive days. In UK Biobank, regularity predicted mortality more strongly than sleep length did (Windred et al. 2024). Most adults score 70–90 on the raw index, so Aurum stretches it: raw 100 shows as 100, 75 as 50, and 50 or below as 0. Without this, nearly everyone would sit near the top.
+
+## Automatic workout detection
+
+Checked against PAMAP2 (9 people wearing heart-rate and motion sensors through labelled activities). Heart rate as a share of
+each person's range separates activities clearly: sitting and housework sit around 5–19 %, walking 35 %, cycling 45 %,
+running 80 %, rope skipping and football 78–95 %. Aurum calls something a walk only with steady stepping and either a
+purposeful pace (100+ steps a minute) or heart rate at least 20 % of your range, so housework counts as steps, not a
+walk. Like Garmin and Fitbit, an activity needs about 10 minutes, a walk can include stops of up to 5 minutes, and when
+the type is unclear it is called "Activity" (as WHOOP does) rather than guessed.

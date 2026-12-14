@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.7 (beta), December 2026
+
+- Helio Strap: set alarms on the band (Devices → band, while connected). It vibrates on your wrist, with optional smart wake
+- Fixed: walks were counted twice, as effort and as stress, which could drain body battery to 0 on an active day
+- Body battery drains more slowly when it's low, so a hard day ends low but not stuck at 0
+- Pottering about no longer counts as exercise: strain and active calories only count real walking (60+ steps a minute) or workouts
+- Better automatic workout detection, checked against lab activity data (PAMAP2): a walk with a short stop stays one walk, housework isn't a walk, and unclear sessions are called "Activity" instead of a guess
+- Fixed: detail sheets shook up and down when pulled past the top
+- Fixed: repeated sleep stages from the band could make time asleep longer than time in bed
+- Recovery and sleep scores are unchanged by this update
+
 ## 0.8.6 (beta), December 2026
 
 - Distance for walks and runs the band detects on its own: about how far and your pace, estimated from your steps and height (the band has no GPS, so no route)
