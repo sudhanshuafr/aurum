@@ -4,7 +4,7 @@
 <p align="center"><b>Your fitness band collects a lot of numbers. Aurum tells you what they mean.</b></p>
 
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-0.8.5%20beta-F5B942">
+<img alt="Version" src="https://img.shields.io/badge/version-0.8.6%20beta-F5B942">
 <img alt="Android" src="https://img.shields.io/badge/Android-9%2B-3DDC84?logo=android&logoColor=white">
 <img alt="Free" src="https://img.shields.io/badge/price-free-2FBF71">
 <img alt="No subscription" src="https://img.shields.io/badge/subscription-none-2FBF71">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.5.apk"><b>⬇ Download for Android (free, 6 MB)</b></a> ·
+<a href="https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.6.apk"><b>⬇ Download for Android (free, 6 MB)</b></a> ·
 <a href="#what-you-get">What you get</a> ·
 <a href="#questions">Questions</a>
 </p>
@@ -102,6 +102,7 @@ The important part: Aurum compares you **with yourself**, not with other people.
 ### 🏃 Workouts and steps, tracked for you
 
 - Aurum **notices your workouts automatically**: walking, running, cycling, weights or interval training. No buttons to press.
+- **Walks and runs get a distance and pace**, even when you never started a workout, estimated from your steps and height. The band has no GPS, so there's no map route.
 - Log anything yourself in a few taps. The **gym log** remembers what you lifted last time, fills in your next set and runs a rest timer between sets.
 - A **daily step goal** that adjusts to you, or set your own.
 - Calories split into **"active"** (from moving) and **"resting"** (what your body uses anyway), so you don't wake up to "300 calories burned" and wonder why.
@@ -184,7 +185,7 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 
 ## How to install
 
-1. On your Android phone, tap **[Download Aurum](https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.5.apk)**.
+1. On your Android phone, tap **[Download Aurum](https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.6.apk)**.
 2. Open the downloaded file. If your phone asks, allow it to install apps from your browser (this app isn't on the Play Store yet).
 3. Follow the short welcome steps: pick a style, add a few details about you, and choose what you wear.
 4. Wear your band as usual. Your scores become more personal over the first week or two.
@@ -194,7 +195,7 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 <details>
 <summary>For the careful: file check (SHA-256)</summary>
 
-`ad2d4a27f1f2e20f2adb7660ae7818a5fdfa2ae0681872492563fc0e7ef8a93e`
+`5a9dde34491ec4410085111f764874a6388d3bb0821752d75f5025a943923560`
 
 </details>
 
