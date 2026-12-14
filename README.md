@@ -93,7 +93,8 @@ The important part: Aurum compares you **with yourself**, not with other people.
 - A **sleep score** for last night
 - **How much sleep you need**, learned from your own good nights rather than a one-size-fits-all 8 hours
 - A **timeline of your night**: light sleep, deep sleep, dream (REM) sleep and time awake
-- **Naps count too**, and they recharge your energy
+- **Naps count too**, and they recharge your energy. Not really asleep? Tap ✕ to remove one
+- **Lying awake in bed isn't counted as sleep.** Aurum checks the band's sleep against your heart rate, steps, skin temperature and stress, using a sleep/wake model tested against lab sleep studies ([how it was tested](docs/sleep-validation.md))
 - A suggested **bedtime for tonight**
 
 <p align="center"><img src="docs/img/sleep.jpg" width="260" alt="Sleep screen"></p>
