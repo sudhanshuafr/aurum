@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.9 (beta), December 2026
+
+- Period days in one tap: flow (light, medium, heavy) and how you feel, from the Cycle page or + Log. The first day after a break is saved as the period start
+- Live workout asks what you're doing first, so calories fit the workout (strength work counts less per heartbeat than cardio)
+
 ## 0.8.8 (beta), December 2026
 
 - Live workout dashboard: big live heart rate in zone colours, timer, calories, strain, average and peak, time in zones; the screen stays on, and you save it as a workout when done (Strain → Live workout)
