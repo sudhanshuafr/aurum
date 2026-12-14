@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.6 (beta), December 2026
+
+- Distance for walks and runs the band detects on its own: about how far and your pace, estimated from your steps and height (the band has no GPS, so no route)
+- Today's distance on the Steps card
+- Activities Aurum found on its own carry a small "Auto" badge
+- Only real walks and runs are listed as activities: steps around the house still count toward your steps, but aren't called a walk
+- A new, simpler app icon
+
 ## 0.8.5 (beta), December 2026
 
 - Updates: Aurum tells you when a new version is out, shows what changed, and downloads and installs it for you (checked against its published SHA-256; Android asks you to confirm)
