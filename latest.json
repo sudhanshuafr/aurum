@@ -1,8 +1,9 @@
 {
-  "version": "0.8.8",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.8.apk",
-  "sha256": "fbb55708bd7fc50b6e1ad7c126b2b1c6a75daa45ce8920e78a7e6e3529e6ea5b",
+  "version": "0.8.9",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.9.apk",
+  "sha256": "0047b55801e804bc2a7f03a622b6bd7cbab9c0536403688d6a45605479df9349",
   "changes": [
-    "Live workout dashboard: big live heart rate in zone colours, timer, calories, strain, average and peak, time in zones; the screen stays on, and you save it as a workout when done (Strain → Live workout)"
+    "Period days in one tap: flow (light, medium, heavy) and how you feel, from the Cycle page or + Log. The first day after a break is saved as the period start",
+    "Live workout asks what you're doing first, so calories fit the workout (strength work counts less per heartbeat than cardio)"
   ]
 }
