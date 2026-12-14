@@ -1,4 +1,17 @@
 {
-  "version": "0.8.4",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.4.apk"
+  "version": "0.8.5",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.5.apk",
+  "sha256": "ad2d4a27f1f2e20f2adb7660ae7818a5fdfa2ae0681872492563fc0e7ef8a93e",
+  "changes": [
+    "Updates: Aurum tells you when a new version is out, shows what changed, and installs it for you",
+    "Sleep start uses the band's own \"fell asleep\" time",
+    "Devices → band: see the band's sleep times for each night",
+    "Fixed: calories and strain no longer count heart rate from before midnight",
+    "Fixed: older days update when missed band history syncs later",
+    "Body battery uses the women's training-load formula for women",
+    "Bio age and fitness compare resting heart rate fairly",
+    "Food search finds accented names (crème, bœuf)",
+    "High heart-rate alert only fires when the rate stays high",
+    "Many smaller stability and security fixes"
+  ]
 }

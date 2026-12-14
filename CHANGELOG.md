@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.8.5 (beta), December 2026
+
+- Updates: Aurum tells you when a new version is out, shows what changed, and downloads and installs it for you (checked against its published SHA-256; Android asks you to confirm)
+- Sleep start uses the band's own "fell asleep" time when its stage list starts later
+- Devices → band: see the band's sleep times for each night, as it reported them
+- Fixed: calories and strain no longer count heart rate from before midnight (about 100–150 kcal too much for early sleepers)
+- Fixed: older days now update when missed band history syncs later
+- Fixed: missing days no longer mix into body battery, learned sleep need or insights
+- Body battery uses the women's training-load formula for women
+- Bio age and fitness compare your sleeping resting heart rate fairly (converted to the awake value the studies used)
+- Cycle phase stops after a long gap in logged periods instead of staying luteal
+- Food search finds accented names (crème, bœuf) from a plain keyboard
+- High heart-rate alert only fires when the rate stays high
+- Health Connect history import retries a month instead of skipping it when the phone is busy
+- Many smaller stability and security fixes from a full code review
+
 ## 0.8.4 (beta), December 2026
 
 - Better sleep detection: a heart-rate sleep/wake model, tested against lab sleep studies (31 people, polysomnography). Waking up in the middle of the night counts as one night with time awake, not a night plus a nap. Lying awake in bed is no longer counted as sleep
