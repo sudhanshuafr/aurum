@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.0 (beta), December 2026
+
+- Meal impact (Fuel page): how much each meal raises your heart rate and for how long, and, once there are enough nights, how late meals, big dinners or alcohol change your overnight heart rate, HRV and deep sleep
+- Levels, streaks and badges now count from the day you installed Aurum; imported Health Connect history still feeds your scores
+
 ## 0.8.9 (beta), December 2026
 
 - Period days in one tap: flow (light, medium, heavy) and how you feel, from the Cycle page or + Log. The first day after a break is saved as the period start

@@ -4,7 +4,7 @@
 <p align="center"><b>Your fitness band collects a lot of numbers. Aurum tells you what they mean.</b></p>
 
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-0.8.9%20beta-F5B942">
+<img alt="Version" src="https://img.shields.io/badge/version-0.9.0%20beta-F5B942">
 <img alt="Android" src="https://img.shields.io/badge/Android-9%2B-3DDC84?logo=android&logoColor=white">
 <img alt="Free" src="https://img.shields.io/badge/price-free-2FBF71">
 <img alt="No subscription" src="https://img.shields.io/badge/subscription-none-2FBF71">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.9.apk"><b>⬇ Download for Android (free, 6 MB)</b></a> ·
+<a href="https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.0.apk"><b>⬇ Download for Android (free, 6 MB)</b></a> ·
 <a href="#what-you-get">What you get</a> ·
 <a href="#questions">Questions</a>
 </p>
@@ -113,6 +113,9 @@ The important part: Aurum compares you **with yourself**, not with other people.
 
 ### 🍽️ Food and calorie tracking
 
+**Meal impact:** see what each meal does to your heart rate, and over time how late or heavy dinners and alcohol change your nights. Only Aurum ties your food log to your overnight heart rate and sleep.
+
+
 - **Just say or type what you ate**: "2 rotis, a katori of dal and a banana". Aurum finds the foods and amounts on your phone, offline, and you check them before they're logged. Works by voice too 🎤.
 - **Search 15,000+ foods** from around the world: hand-checked Indian, European, American, Italian, Mexican, Chinese, Japanese, Thai and Middle Eastern dishes, plus the full USDA and French CIQUAL food tables. Works offline.
 - Log by **breakfast, lunch, snacks and dinner**, in servings or grams.
@@ -187,7 +190,7 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 
 ## How to install
 
-1. On your Android phone, tap **[Download Aurum](https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.9.apk)**.
+1. On your Android phone, tap **[Download Aurum](https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.0.apk)**.
 2. Open the downloaded file. If your phone asks, allow it to install apps from your browser (this app isn't on the Play Store yet).
 3. Follow the short welcome steps: pick a style, add a few details about you, and choose what you wear.
 4. Wear your band as usual. Your scores become more personal over the first week or two.
@@ -197,7 +200,7 @@ Pick a **cat, puppy or egg pet** that reacts to how you're doing: bouncy when yo
 <details>
 <summary>For the careful: file check (SHA-256)</summary>
 
-`0047b55801e804bc2a7f03a622b6bd7cbab9c0536403688d6a45605479df9349`
+`c79cb0c90f366e6d6551a910fa86913d59cf47b3d1271b27ec8e024b0a70af37`
 
 </details>
 

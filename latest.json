@@ -1,9 +1,9 @@
 {
-  "version": "0.8.9",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.8.9.apk",
-  "sha256": "0047b55801e804bc2a7f03a622b6bd7cbab9c0536403688d6a45605479df9349",
+  "version": "0.9.0",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.0.apk",
+  "sha256": "c79cb0c90f366e6d6551a910fa86913d59cf47b3d1271b27ec8e024b0a70af37",
   "changes": [
-    "Period days in one tap: flow (light, medium, heavy) and how you feel, from the Cycle page or + Log. The first day after a break is saved as the period start",
-    "Live workout asks what you're doing first, so calories fit the workout (strength work counts less per heartbeat than cardio)"
+    "Meal impact (Fuel page): how much each meal raises your heart rate and for how long, and, once there are enough nights, how late meals, big dinners or alcohol change your overnight heart rate, HRV and deep sleep",
+    "Levels, streaks and badges now count from the day you installed Aurum; imported Health Connect history still feeds your scores"
   ]
 }
