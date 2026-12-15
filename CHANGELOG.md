@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.1 (beta), December 2026
+
+- Sleep start: the band moves a night's start later as it syncs; Aurum now keeps the earliest time it reported, which matches when people actually fell asleep
+
 ## 0.9.0 (beta), December 2026
 
 - Meal impact (Fuel page): how much each meal raises your heart rate and for how long, and, once there are enough nights, how late meals, big dinners or alcohol change your overnight heart rate, HRV and deep sleep
