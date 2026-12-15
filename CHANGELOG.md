@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.2 (beta), December 2026
+
+- Back up to a file and restore it (You → Your data): history, logs and settings move with you to a new phone
+- Bug reports include the last week's scores and any recent crash, so problems get fixed faster (no name or account)
+- Update check is more reliable on networks that block some GitHub servers, and never says "up to date" when it couldn't check
+
 ## 0.9.1 (beta), December 2026
 
 - Sleep start: the band moves a night's start later as it syncs; Aurum now keeps the earliest time it reported, which matches when people actually fell asleep
