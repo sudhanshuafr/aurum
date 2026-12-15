@@ -1,8 +1,10 @@
 {
-  "version": "0.9.1",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.1.apk",
-  "sha256": "d27c00aa737a5c62a3a5eaaaa930a806b4ad54222b905e0bdcc518dddc6e12e5",
+  "version": "0.9.2",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.2.apk",
+  "sha256": "c2aeb74a8891d1582222cc25523c83347d993fced2d954217672d090b8d45d6c",
   "changes": [
-    "Sleep start: the band moves a night's start later as it syncs; Aurum now keeps the earliest time it reported, which matches when people actually fell asleep"
+    "Back up to a file and restore it (You → Your data): history, logs and settings move with you to a new phone",
+    "Bug reports include the last week's scores and any recent crash, so problems get fixed faster (no name or account)",
+    "Update check is more reliable on networks that block some GitHub servers, and never says \"up to date\" when it couldn't check"
   ]
 }
