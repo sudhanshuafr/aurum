@@ -7,7 +7,7 @@
 - Exercise progress charts in Trends and Strain: see your progressive overload
 - Import lifts from Strong, Hevy or Lyfta (CSV, You → Your data)
 - Sleep: time in bed before falling asleep now shows as awake; Total sleep and Actual sleep both shown; set your own bedtime if the band missed it
-- Focus views (You → Appearance): one tap for Fuel, Lift, Recovery or Full data
+- Focus views (You → Appearance): one tap for Fuel, Lift, Recovery or Full data; tabs and Home cards both change
 - Optional: sync your Helio Strap's data to Health Connect (You → Devices)
 
 ## 0.9.2 (beta), December 2026

@@ -1,14 +1,14 @@
 {
   "version": "0.9.3",
   "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.3.apk",
-  "sha256": "ec00798f5736e81c7856f7c1c1a4d4bfbbe0ea7c898f0f247baa1afda5df4cc8",
+  "sha256": "ffe9a806fd83618a18ea718135f05026efd79078db99e803d5dcefada45af02e",
   "changes": [
     "Workout routines: build your own split (Push / Pull / Legs or any custom one) from the library or your own exercises, then start it and log set by set",
     "PR badges as you lift (heaviest weight, best estimated 1RM, best set volume)",
     "Exercise progress charts in Trends and Strain: see your progressive overload",
     "Import lifts from Strong, Hevy or Lyfta (CSV, You → Your data)",
     "Sleep: time in bed before falling asleep now shows as awake; Total sleep and Actual sleep both shown; set your own bedtime if the band missed it",
-    "Focus views (You → Appearance): one tap for Fuel, Lift, Recovery or Full data",
+    "Focus views (You → Appearance): one tap for Fuel, Lift, Recovery or Full data; tabs and Home cards both change",
     "Optional: sync your Helio Strap's data to Health Connect (You → Devices)"
   ]
 }
