@@ -1,10 +1,10 @@
 {
-  "version": "0.9.5",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.5.apk",
-  "sha256": "fbff5c9e67b88c394a1acdada19d33394acb0991e9c903730a638d78ac5f009b",
+  "version": "0.9.6",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6.apk",
+  "sha256": "d0863f5c142c7975741e74ab60b48790a16445b992f1ddf3220d9c7a3c00e46e",
   "changes": [
-    "Find my band (You → Devices): your Helio Strap vibrates and a live signal meter shows how close you are; stops after 60 s or when you tap Stop",
-    "Restart band (You → Devices), shown when your band offers it; it reconnects by itself",
-    "Your strap buzzes when you reach a goal, even with the app closed: steps, Move ring, strain target or active calories (choose in You → Devices)"
+    "Smart alarm (Sleep page): wakes you in light sleep up to 30 min before your alarm, using your band's heart rate; a backup alarm on the band rings at the exact time",
+    "Scan food barcodes (Add food → Scan barcode): looks up packaged foods on Open Food Facts and remembers them for offline scans",
+    "Set a daily calories-burned goal in Fuel; your band buzzes when you reach it"
   ]
 }
