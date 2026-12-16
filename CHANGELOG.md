@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.6 (beta), December 2026
+
+- Smart alarm (Sleep page): wakes you in light sleep up to 30 min before your alarm, using your band's heart rate; a backup alarm on the band rings at the exact time
+- Scan food barcodes (Add food → Scan barcode): looks up packaged foods on Open Food Facts and remembers them for offline scans
+- Set a daily calories-burned goal in Fuel; your band buzzes when you reach it
+
 ## 0.9.5 (beta), December 2026
 
 - Find my band (You → Devices): your Helio Strap vibrates and a live signal meter shows how close you are; stops after 60 s or when you tap Stop
