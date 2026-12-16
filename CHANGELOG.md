@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.9.3 (beta), December 2026
+
+- Workout routines: build your own split (Push / Pull / Legs or any custom one) from the library or your own exercises, then start it and log set by set
+- PR badges as you lift (heaviest weight, best estimated 1RM, best set volume)
+- Exercise progress charts in Trends and Strain: see your progressive overload
+- Import lifts from Strong, Hevy or Lyfta (CSV, You → Your data)
+- Sleep: time in bed before falling asleep now shows as awake; Total sleep and Actual sleep both shown; set your own bedtime if the band missed it
+- Focus views (You → Appearance): one tap for Fuel, Lift, Recovery or Full data
+- Optional: sync your Helio Strap's data to Health Connect (You → Devices)
+
 ## 0.9.2 (beta), December 2026
 
 - Back up to a file and restore it (You → Your data): history, logs and settings move with you to a new phone
