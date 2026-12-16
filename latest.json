@@ -1,10 +1,10 @@
 {
-  "version": "0.9.4",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.4.apk",
-  "sha256": "a7573d49aa8bf73833a51740c5bbca5dda5f00c3e7d94e5ec03a3e20d7246fce",
+  "version": "0.9.5",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.5.apk",
+  "sha256": "fbff5c9e67b88c394a1acdada19d33394acb0991e9c903730a638d78ac5f009b",
   "changes": [
-    "Band reconnects by itself when you come back in range (no more stuck on \"Connecting\"), and right away when you open the app",
-    "Bio age widget now shows the same number as the app",
-    "Focus views change Home cards too, and show which one is on"
+    "Find my band (You → Devices): your Helio Strap vibrates and a live signal meter shows how close you are; stops after 60 s or when you tap Stop",
+    "Restart band (You → Devices), shown when your band offers it; it reconnects by itself",
+    "Your strap buzzes when you reach a goal, even with the app closed: steps, Move ring, strain target or active calories (choose in You → Devices)"
   ]
 }

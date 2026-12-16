@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.5 (beta), December 2026
+
+- Find my band (You → Devices): your Helio Strap vibrates and a live signal meter shows how close you are; stops after 60 s or when you tap Stop
+- Restart band (You → Devices), shown when your band offers it; it reconnects by itself
+- Your strap buzzes when you reach a goal, even with the app closed: steps, Move ring, strain target or active calories (choose in You → Devices)
+
 ## 0.9.4 (beta), December 2026
 
 - Band reconnects by itself when you come back in range (no more stuck on "Connecting"), and right away when you open the app
