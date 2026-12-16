@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.6b (beta), December 2026
+
+- Exercise progress: pick an exercise from a searchable dropdown
+- Rest timer tells you when rest is over: sound (headphones too), phone vibration or a band buzz, your choice
+- The background notification and band link come back by themselves when you open Aurum or restart your phone
+
 ## 0.9.6 (beta), December 2026
 
 - Smart alarm (Sleep page): wakes you in light sleep up to 30 min before your alarm, using your band's heart rate; a backup alarm on the band rings at the exact time

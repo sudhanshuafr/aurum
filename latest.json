@@ -1,10 +1,10 @@
 {
-  "version": "0.9.6",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6.apk",
-  "sha256": "d0863f5c142c7975741e74ab60b48790a16445b992f1ddf3220d9c7a3c00e46e",
+  "version": "0.9.6.1",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6b.apk",
+  "sha256": "87415ddb4f85768743904afb273d3d43d1b19f69e0551c00d78eb8bed26eea8a",
   "changes": [
-    "Smart alarm (Sleep page): wakes you in light sleep up to 30 min before your alarm, using your band's heart rate; a backup alarm on the band rings at the exact time",
-    "Scan food barcodes (Add food → Scan barcode): looks up packaged foods on Open Food Facts and remembers them for offline scans",
-    "Set a daily calories-burned goal in Fuel; your band buzzes when you reach it"
+    "Exercise progress: pick an exercise from a searchable dropdown",
+    "Rest timer tells you when rest is over: sound (headphones too), phone vibration or a band buzz, your choice",
+    "The background notification and band link come back by themselves when you open Aurum or restart your phone"
   ]
 }
