@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.4 (beta), December 2026
+
+- Band reconnects by itself when you come back in range (no more stuck on "Connecting"), and right away when you open the app
+- Bio age widget now shows the same number as the app
+- Focus views change Home cards too, and show which one is on
+
 ## 0.9.3 (beta), December 2026
 
 - Workout routines: build your own split (Push / Pull / Legs or any custom one) from the library or your own exercises, then start it and log set by set
