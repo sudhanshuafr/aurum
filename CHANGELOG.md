@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.6e (beta), December 2026
+
+- Midnight rollover: Home, widgets, Journal and Cycle now roll over automatically to the new day at midnight while background sync stays running (history browsing stays on the day you picked)
+- Band vibration & Find my band: fixed silent BLE disconnects and channel stalls that stopped Find my band, goal-reached buzzes and live signal strength until reconnecting; added a 3-minute link watchdog and clearer status while connecting
+- Health Connect sync (strap): now also writes respiratory rate, distance, active & total calories, skin temperature, VO2max and mapped workout types (tap "Allow new data types" in You → Devices)
+- Stability & responsiveness: moved smart-alarm and screen database reads off the main thread, guarded backup restore against background writes, fixed refresh lockups, and hardened Wear OS and BLE heart-rate services
+
 ## 0.9.6d (beta), December 2026
 
 - Languages: English, Español, Français, Deutsch, Русский, Українська, हिन्दी, 中文, 日本語 (You → Appearance → Language, or follows your phone)

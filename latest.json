@@ -1,11 +1,11 @@
 {
-  "version": "0.9.6.3",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6d.apk",
-  "sha256": "9fcf9953854d6bc0e8dae30143419e675f5ac0d689bfff799520f466baceb305",
+  "version": "0.9.6.4",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6e.apk",
+  "sha256": "5de29834a8d434129bf93c766502e0edf1869e4fe9e47addcc8a098ccf4cab3e",
   "changes": [
-    "Languages: English, Español, Français, Deutsch, Русский, Українська, हिन्दी, 中文, 日本語 (You → Appearance → Language, or follows your phone)",
-    "Saved meals add back as their separate foods, so you can adjust each one",
-    "Smart alarm fixes: the smart window now opens before the alarm, asks for the alarm permission on Android 12+, snooze can't crash, live clock",
-    "Fixes: barcode scanning on Samsung and Pixel, sturdier Health Connect sync and food lookup, updates must match their checksum"
+    "Midnight rollover: Today, widgets, Journal and Cycle automatically advance to the new day at midnight even while background sync keeps running",
+    "Band vibration & Find my band: fixed silent BLE drops and channel stalls that stopped Find my band, goal buzzes and signal strength until reconnecting",
+    "Health Connect sync: now also writes respiratory rate, distance, active & total calories, skin temperature, VO2max and mapped workout types (tap Allow new data types in You -> Devices)",
+    "Stability: offloaded smart alarm & screen database queries from the main thread, safer backup restore, and sturdier BLE/Wear background services"
   ]
 }
