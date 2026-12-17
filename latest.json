@@ -1,9 +1,11 @@
 {
-  "version": "0.9.6.2",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6c.apk",
-  "sha256": "4549401bda96ec05d76c15262a9470f08d1bb9b068692264fdd6b5d98c9c8893",
+  "version": "0.9.6.3",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6d.apk",
+  "sha256": "9fcf9953854d6bc0e8dae30143419e675f5ac0d689bfff799520f466baceb305",
   "changes": [
-    "Calories-burned goal now counts active calories only (movement and workouts), the same number as Today's energy",
-    "Calorie goal: set your own daily number (e.g. 2,000 kcal) besides the weight-change plans"
+    "Languages: English, Español, Français, Deutsch, Русский, Українська, हिन्दी, 中文, 日本語 (You → Appearance → Language, or follows your phone)",
+    "Saved meals add back as their separate foods, so you can adjust each one",
+    "Smart alarm fixes: the smart window now opens before the alarm, asks for the alarm permission on Android 12+, snooze can't crash, live clock",
+    "Fixes: barcode scanning on Samsung and Pixel, sturdier Health Connect sync and food lookup, updates must match their checksum"
   ]
 }
