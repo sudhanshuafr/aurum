@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.6d (beta), December 2026
+
+- Languages: English, Español, Français, Deutsch, Русский, Українська, हिन्दी, 中文, 日本語 (You → Appearance → Language, or follows your phone)
+- Saved meals add back as their separate foods, so you can adjust each one
+- Smart alarm fixes: the smart window now opens before the alarm, asks for the alarm permission on Android 12+, snooze can't crash, live clock
+- Fixes: barcode scanning on Samsung and Pixel, sturdier Health Connect sync and food lookup, updates must match their checksum
+
 ## 0.9.6c (beta), December 2026
 
 - Calories-burned goal now counts active calories only (movement and workouts), the same number as Today's energy
