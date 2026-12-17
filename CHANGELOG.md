@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.6g (beta), December 2026
+
+- Performance & battery: one-time 14-day backfill with Health Connect prefetch, batched sleep/nap queries, linear fitness-fatigue calculation, and stopped idle 10s band flush loop when disconnected
+- Reliability: fixed BLE heart-rate strap error reconnect loops, date-switch refresh race, Health Connect 24h heart-rate continuity across midnight, and Wear HR Stream permission re-prompt
+- Languages & UI: fixed `%s`-only translation templates, locale-aware date formatting, Zepp sign-in localization, and 48dp touch targets in bottom navigation and Cycle
+
 ## 0.9.6f (beta), December 2026
 
 - Midnight rollover: Home, widgets, Journal and Cycle now roll over automatically to the new day at midnight while background sync stays running (history browsing stays on the day you picked)
