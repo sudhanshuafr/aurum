@@ -1,7 +1,7 @@
 {
-  "version": "0.9.6.4",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6e.apk",
-  "sha256": "5de29834a8d434129bf93c766502e0edf1869e4fe9e47addcc8a098ccf4cab3e",
+  "version": "0.9.6.5",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6f.apk",
+  "sha256": "766cb73e9d2a3933c9fbbf1e0dc20373652c9aff7c453c536b673b7c12d6b92e",
   "changes": [
     "Midnight rollover: Today, widgets, Journal and Cycle automatically advance to the new day at midnight even while background sync keeps running",
     "Band vibration & Find my band: fixed silent BLE drops and channel stalls that stopped Find my band, goal buzzes and signal strength until reconnecting",

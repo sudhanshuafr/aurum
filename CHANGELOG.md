@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.9.6e (beta), December 2026
+## 0.9.6f (beta), December 2026
 
 - Midnight rollover: Home, widgets, Journal and Cycle now roll over automatically to the new day at midnight while background sync stays running (history browsing stays on the day you picked)
 - Band vibration & Find my band: fixed silent BLE disconnects and channel stalls that stopped Find my band, goal-reached buzzes and live signal strength until reconnecting; added a 3-minute link watchdog and clearer status while connecting
