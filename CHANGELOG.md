@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.6c (beta), December 2026
+
+- Calories-burned goal now counts active calories only (movement and workouts), the same number as Today's energy
+- Calorie goal: set your own daily number (e.g. 2,000 kcal) besides the weight-change plans
+
 ## 0.9.6b (beta), December 2026
 
 - Exercise progress: pick an exercise from a searchable dropdown
