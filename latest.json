@@ -1,10 +1,9 @@
 {
-  "version": "0.9.6.1",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6b.apk",
-  "sha256": "87415ddb4f85768743904afb273d3d43d1b19f69e0551c00d78eb8bed26eea8a",
+  "version": "0.9.6.2",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6c.apk",
+  "sha256": "4549401bda96ec05d76c15262a9470f08d1bb9b068692264fdd6b5d98c9c8893",
   "changes": [
-    "Exercise progress: pick an exercise from a searchable dropdown",
-    "Rest timer tells you when rest is over: sound (headphones too), phone vibration or a band buzz, your choice",
-    "The background notification and band link come back by themselves when you open Aurum or restart your phone"
+    "Calories-burned goal now counts active calories only (movement and workouts), the same number as Today's energy",
+    "Calorie goal: set your own daily number (e.g. 2,000 kcal) besides the weight-change plans"
   ]
 }
