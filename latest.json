@@ -1,6 +1,6 @@
 {
   "version": "0.9.6.7",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6h.apk",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6g.apk",
   "sha256": "9e178a0f4407a2b7b2ba881e76694456cc93753e2d7b74e9d780d8e86986633c",
   "changes": [
     "Band battery fix: drops BLE connection priority to low power when idle, unsubscribes live HR and history notifications when not in use, and throttles background syncs",
