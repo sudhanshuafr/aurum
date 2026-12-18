@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.6h (beta), December 2026
+
+- Band battery fix: drops BLE connection priority to low power when idle (raising only during sync), unsubscribes live HR and history notifications when not needed, and throttles background syncs
+- Sleep accuracy: stopped prepending pre-sleep time in bed as an Awake stage (fixes inflated Awake % and efficiency), and aligned Total sleep vs Time in bed labels
+- Shared date bar & calendar picker across Home, Recovery, Strain, Sleep, Vitals, Fuel and Cycle
+- Fuel: added daily water intake tracker (interactive glass grid, editable goal/cup size, and Health Connect hydration sync) plus direct "Ask AI" search from Add food and 1-tap Save to My foods
+- Devices & notification: displays Helio Strap charging status with animation and firmware version
+
 ## 0.9.6g (beta), December 2026
 
 - Performance & battery: one-time 14-day backfill with Health Connect prefetch, batched sleep/nap queries, linear fitness-fatigue calculation, and stopped idle 10s band flush loop when disconnected
