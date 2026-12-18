@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.6j (beta), December 2026
+
+- Under-the-hood stability & reliability fixes (no visual or workflow changes): fixed BLE live HR disable/start race, stale reconnect/sync guards, Find my band double-tap race, backup restore flush synchronization, water cross-date race, Health Connect insert retry/bounds guards, live workout foreground service keepalive, smart alarm snooze cancellation, `GattClient` null safety, and AI food auto-search rotation guard
+
 ## 0.9.6i (beta), December 2026
 
 - Live workout fix: tapping the notification to reopen Aurum no longer ends an active workout

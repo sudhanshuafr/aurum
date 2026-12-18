@@ -1,13 +1,8 @@
 {
-  "version": "0.9.6.8",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6i.apk",
-  "sha256": "fd08ca0d14f49bc4a204bd5a6de0e43cb4784f3ec4d7c0026df43bdf72f38fad",
+  "version": "0.9.6.9",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6j.apk",
+  "sha256": "6351b1ef0de4477965270e35cf7b1d52ce98f23200894dd8bbad94a5588bbc41",
   "changes": [
-    "Live workout fix: tapping the notification to reopen Aurum no longer ends an active workout",
-    "Database safety: handles downgrades from newer test databases cleanly without crashing or losing data",
-    "Band battery fix: drops BLE connection priority to low power when idle, unsubscribes live HR and history notifications when not in use, and throttles background syncs",
-    "Shared date bar & calendar picker across Home, Recovery, Strain, Sleep, Vitals, Fuel and Cycle",
-    "Fuel: water intake tracker with interactive glasses, customizable goal/cup size, Health Connect sync, and direct Ask AI search from Add food",
-    "Devices & notification: shows Helio Strap charging status, animated charging indicator, and firmware version"
+    "Under-the-hood stability & reliability fixes across BLE live HR, reconnects, sync debouncing, Find my band, backup restore, water date switching, Health Connect sync, live workout keepalive, smart alarms, and Add food AI auto-search (no UI changes)"
   ]
 }
