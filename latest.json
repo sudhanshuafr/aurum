@@ -1,10 +1,11 @@
 {
-  "version": "0.9.6.6",
-  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6g.apk",
-  "sha256": "9e178a0f4407a2b7b2ba881e76694456cc93753e2d7b74e9d780d8e86986633c",
+  "version": "0.9.6.8",
+  "apk": "https://github.com/sudhanshuafr/aurum/raw/main/downloads/Aurum-0.9.6i.apk",
+  "sha256": "fd08ca0d14f49bc4a204bd5a6de0e43cb4784f3ec4d7c0026df43bdf72f38fad",
   "changes": [
+    "Live workout fix: tapping the notification to reopen Aurum no longer ends an active workout",
+    "Database safety: handles downgrades from newer test databases cleanly without crashing or losing data",
     "Band battery fix: drops BLE connection priority to low power when idle, unsubscribes live HR and history notifications when not in use, and throttles background syncs",
-    "Sleep accuracy: pre-sleep time in bed no longer inflates Awake % or lowers efficiency; Total sleep and Time in bed now match clearly",
     "Shared date bar & calendar picker across Home, Recovery, Strain, Sleep, Vitals, Fuel and Cycle",
     "Fuel: water intake tracker with interactive glasses, customizable goal/cup size, Health Connect sync, and direct Ask AI search from Add food",
     "Devices & notification: shows Helio Strap charging status, animated charging indicator, and firmware version"
